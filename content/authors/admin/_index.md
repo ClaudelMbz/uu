@@ -1,16 +1,16 @@
 ---
 # Display name
-title: 吳健雄
+title: Claudel MUBENZEM
 
 # Name pronunciation (optional)
-name_pronunciation: Chien Shiung Wu
+name_pronunciation: Claudel Mubenzem
 
 # Full name (for SEO)
-first_name: Shiung Wu
-last_name: Chien
+first_name: Claudel
+last_name: MUBENZEM
 
 # Pronouns (optional)
-pronouns: she/her
+pronouns: he/him
 
 # Status emoji
 status:
@@ -23,27 +23,27 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Chief Scientist
+role: Student Engineer | AI & Blockchain & Data
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: OpenAI
-    url: https://openai.com/
+  - name: Student Engineer
+    url: https://www.linkedin.com/in/claudel-mubenzem-47a9ba24b
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:your-email@example.com'
+    url: 'mailto:roimubenzem@gmail.com'
     label: E-mail Me
   - icon: brands/x
     url: https://twitter.com/GetResearchDev
   - icon: brands/instagram
     url: https://www.instagram.com/
   - icon: brands/github
-    url: https://github.com/gcushen
+    url: https://github.com/claudelMbz
   - icon: brands/linkedin
-    url: https://www.linkedin.com/
+    url: https://www.linkedin.com/in/claudel-mubenzem-47a9ba24b
   - icon: academicons/google-scholar
     url: https://scholar.google.com/
   - icon: academicons/orcid
@@ -51,8 +51,10 @@ profiles:
 
 interests:
   - Artificial Intelligence
-  - Computational Linguistics
-  - Information Retrieval
+  - Blockchain Technology
+  - Data Science
+  - Machine Learning
+  - Full-Stack Development
 
 education:
   - area: PhD Artificial Intelligence
@@ -186,4 +188,8 @@ awards:
 
 ## About Me
 
-Chien Shiung Wu is a professor of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+Claudel MUBENZEM is a passionate Student Engineer specializing in Artificial Intelligence, Blockchain Technology, and Data Science. With a strong foundation in modern programming languages and frameworks, he develops innovative solutions that bridge the gap between theoretical concepts and practical applications.
+
+His expertise spans across multiple domains including machine learning, full-stack development, and distributed systems. Claudel is particularly interested in exploring the intersection of AI and blockchain technology to create next-generation applications.
+
+Currently pursuing advanced studies in engineering while actively contributing to open-source projects and building a portfolio that showcases his technical skills and creative problem-solving abilities.

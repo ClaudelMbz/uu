@@ -1,20 +1,14 @@
 ---
 # Display name
-title: Claudel MUBENZEM
-
-# Name pronunciation (optional)
-name_pronunciation: Claudel Mubenzem
+title: Claudel Mubenzem
 
 # Full name (for SEO)
 first_name: Claudel
-last_name: MUBENZEM
-
-# Pronouns (optional)
-pronouns: he/him
+last_name: Mubenzem
 
 # Status emoji
 status:
-  icon: ☕️
+  icon: 🔧
 
 # Is this the primary user of the site?
 superuser: true
@@ -23,12 +17,12 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Student Engineer | AI & Blockchain & Data
+role: Aspiring AI & Automation Engineer
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Student Engineer
-    url: https://www.linkedin.com/in/claudel-mubenzem-47a9ba24b
+  - name: Engineering Student
+    url: https://linkedin.com/in/claudel-mubenzem-47a9ba24b
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -36,160 +30,152 @@ profiles:
   - icon: at-symbol
     url: 'mailto:roimubenzem@gmail.com'
     label: E-mail Me
-  - icon: brands/x
-    url: https://twitter.com/GetResearchDev
-  - icon: brands/instagram
-    url: https://www.instagram.com/
   - icon: brands/github
     url: https://github.com/claudelMbz
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/claudel-mubenzem-47a9ba24b
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/
-  - icon: academicons/orcid
-    url: https://orcid.org/
+    url: https://linkedin.com/in/claudel-mubenzem-47a9ba24b
+  - icon: cv
+    url: profile.pdf
+    label: Download CV
 
 interests:
-  - Artificial Intelligence
-  - Blockchain Technology
-  - Data Science
-  - Machine Learning
-  - Full-Stack Development
+  - AI & Machine Learning (RAG, Agents, Prompting)
+  - Industrial Data & Process Optimization
+  - Gen AI Tools
+  - Automation & Productive Workflows
+  - Technical documentation (PRD) & product-ready systems
 
 education:
-  - area: PhD Artificial Intelligence
-    institution: Stanford University
-    date_start: 2016-01-01
-    date_end: 2020-12-31
+  - area: Bachelor of Science (B.Sc.) in Engineering – ULC-ICAM, Generalist Polytechnic Track
+    institution: Faculté d'ingénierie ULC-Icam
+    date_start: 2022-09-01
+    date_end: 2025-06-30
     summary: |
-      Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
-    button:
-      text: 'Read Thesis'
-      url: 'https://example.com'
-  - area: MEng Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      GPA: 3.8/4.0
-
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - area: BSc Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      GPA: 3.4/4.0
+      Computer Science, Mathematics & Communications with Management
+      Generalist engineering training with specialization in computer science, mathematics and communications.
       
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-work:
-  - position: Director of Cloud Infrastructure
-    company_name: GenCoin
-    company_url: ''
-    company_logo: ''
-    date_start: 2021-01-01
-    date_end: ''
-    summary: |2-
-      Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - position: Backend Software Engineer
-    company_name: X
-    company_url: ''
-    company_logo: ''
-    date_start: 2016-01-01
-    date_end: 2020-12-31
+      Fields of study:
+      - Computer Science & Programming
+      - Mathematics & Applied Sciences
+      - Communications Systems
+      - Management & Engineering Economics
+      - Data Analysis & Industrial Modeling
+  - area: Mathematics and Physics
+    institution: Collège Bonsomi
+    date_start: 2016-09-01
+    date_end: 2022-09-30
     summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      High School Diploma with specialization in Mathematics and Physics
+      Strong foundation in fundamental sciences preparing for engineering studies.
+work:
+  - position: Data Analyst and Industrial Implementation
+    company_name: DBD SARL
+    company_url: ''
+    company_logo: ''
+    date_start: 2025-06-01
+    date_end: 2025-08-31
+    summary: |2-
+      Main responsibilities:
+      - Design reproducible factory models integrating costs, pricing, logistics, machinery and resources
+      - Write detailed technical documents (PRD) to facilitate field implementation
+      - Analyze industrial data to support strategic decisions and validate profitability
+      - Optimize operational performance through analysis and modeling
+      - Ensure the link between technical documentation, industrial strategy and data analysis
+  - position: Assistant Electrical Technician
+    company_name: Universal Project Consulting
+    company_url: ''
+    company_logo: ''
+    date_start: 2024-01-01
+    date_end: 2024-03-31
+    summary: |2-
+      Projects completed:
+      - Air conditioning system installation
+      - Fire safety system renovation at the World Bank
+      - Photovoltaic power supply system installation (MPPT)
+      - Solar water pump installation
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
 skills:
-  - name: Technical Skills
-    items:
-      - name: Python
-        description: ''
+  - items:
+      - name: AI & Machine Learning
+        description: 'RAG pipelines, LlamaIndex, Ollama'
         percent: 80
+        icon: cpu-chip
+      - name: Python Development
+        description: 'FastAPI, automation, web scraping'
+        percent: 90
         icon: code-bracket
-      - name: Data Science
-        description: ''
-        percent: 100
+      - name: JavaScript & Extensions
+        description: 'Chrome APIs, web development'
+        percent: 85
+        icon: code-bracket
+      - name: Data Analysis
+        description: 'Process optimization & insights'
+        percent: 85
         icon: chart-bar
-      - name: SQL
-        description: ''
-        percent: 40
-        icon: circle-stack
-  - name: Hobbies
-    color: '#eeac02'
-    color_border: '#f0bf23'
-    items:
-      - name: Hiking
-        description: ''
-        percent: 60
-        icon: person-simple-walk
-      - name: Cats
-        description: ''
-        percent: 100
-        icon: cat
-      - name: Photography
-        description: ''
+      - name: Database Systems
+        description: 'MongoDB, PostgreSQL, Qdrant'
         percent: 80
-        icon: camera
+        icon: circle-stack
+      - name: Technical Documentation
+        description: 'PRD writing, specifications'
+        percent: 90
+        icon: document-text
+      - name: Project Management
+        description: 'Team coordination, implementation'
+        percent: 75
+        icon: clipboard-document-check
+      - name: DevOps & Automation
+        description: 'Docker, n8n workflows'
+        percent: 75
+        icon: cog-6-tooth
+      - name: Problem Solving
+        description: 'System analysis, optimization'
+        percent: 85
+        icon: light-bulb
 
 languages:
   - name: English
+    percent: 77
+  - name: French
     percent: 100
-  - name: Chinese
-    percent: 75
-  - name: Portuguese
-    percent: 25
+  - name: Lingala
+    percent: 85
 
-# Awards.
+# Awards/Certifications.
 #   Add/remove as many awards below as you like.
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
-  - title: Neural Networks and Deep Learning
-    url: https://www.coursera.org/learn/neural-networks-deep-learning
-    date: '2023-11-25'
-    awarder: Coursera
-    icon: coursera
+  - title: CS50x - Introduction to Computer Science
+    url: https://cs50.harvard.edu/x/
+    date: '2023-12-15'
+    awarder: Harvard University
+    icon: academicons/harvard
     summary: |
-      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  - title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-    date: '2023-07-01'
-    awarder: edX
-    icon: edx
+      Completed Harvard's flagship introduction to computer science course. Learned fundamental concepts including algorithms, data structures, software engineering, and web development. Projects included implementing algorithms in C, building web applications with Python/Flask, and creating mobile apps.
+  - title: CS50 AI with Python
+    url: https://cs50.harvard.edu/ai/
+    date: '2024-03-20'
+    awarder: Harvard University  
+    icon: academicons/harvard
     summary: |
-      Learned:
-      - Synthesize your own blockchain solutions
-      - Gain an in-depth understanding of the specific mechanics of Bitcoin
-      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  - title: 'Object-Oriented Programming in R'
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    certificate_url: https://www.datacamp.com
-    date: '2023-01-21'
-    awarder: datacamp
-    icon: datacamp
+      Specialized course focusing on artificial intelligence and machine learning using Python. Covered search algorithms, knowledge representation, uncertainty, optimization, learning, neural networks, and natural language processing. Implemented AI projects including game-playing agents and neural networks.
+  - title: AWS BNB Node Runners
+    url: https://aws.amazon.com/
+    date: '2024-01-10'
+    awarder: Amazon Web Services
+    icon: brands/aws
     summary: |
-      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
+      Certification in blockchain node operations and infrastructure management on AWS. Learned to deploy, monitor, and maintain blockchain nodes with focus on reliability, security, and scalability. Gained expertise in cloud-based blockchain infrastructure and distributed systems.
+
 ---
 
 ## About Me
 
-Claudel MUBENZEM is a passionate Student Engineer specializing in Artificial Intelligence, Blockchain Technology, and Data Science. With a strong foundation in modern programming languages and frameworks, he develops innovative solutions that bridge the gap between theoretical concepts and practical applications.
+I am an Aspiring AI & Automation Engineer and an engineering student passionate about bridging Computer Science, Mathematics, and Management to build intelligent and scalable systems. My approach is simple: I take an idea, prototype fast, validate with real-world feedback, and deliver a working MVP.
 
-His expertise spans across multiple domains including machine learning, full-stack development, and distributed systems. Claudel is particularly interested in exploring the intersection of AI and blockchain technology to create next-generation applications.
+Projects like PromptForge and my n8n automations show how I can transform concepts into actionable solutions that blend AI, data, and automation. I am currently focused on AI engineering, workflow automation, and intelligent systems, building expertise in machine learning, cloud platforms, and data-driven decision-making.
 
-Currently pursuing advanced studies in engineering while actively contributing to open-source projects and building a portfolio that showcases his technical skills and creative problem-solving abilities.
+My goal is to create tools and platforms that boost productivity, optimize processes, and make technology accessible to all. Always curious, always building — I believe in learning by doing and in sharing my progress through impactful projects.

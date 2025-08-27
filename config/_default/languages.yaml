@@ -1,22 +1,50 @@
-# Languages
-#   Create a section for each of your site's languages.
-#   Documentation: https://docs.hugoblox.com/reference/language/
-
-# Default language
 en:
   languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  languageName: English
+  weight: 1
+  title: "Claudel Mubenzem - Portfolio"
+  params:
+    description: "Aspiring AI & Automation Engineer - Transforming ideas into intelligent solutions"
+  menu:
+    main:
+      - name: Bio
+        url: /
+        weight: 10
+      - name: Experience
+        url: experience/
+        weight: 20
+      - name: Projects
+        url: projects/
+        weight: 30
+      - name: Certifications
+        url: certifications/
+        weight: 40
+      - name: Contact
+        url: contact/
+        weight: 50
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  languageCode: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+fr:
+  languageCode: fr-fr
+  languageName: Français
+  weight: 2
+  contentDir: content/fr
+  title: "Claudel Mubenzem - Portfolio"
+  params:
+    description: "Ingénieur IA & Automatisation en devenir - Transformer les idées en solutions intelligentes"
+  menu:
+    main:
+      - name: Bio
+        url: /
+        weight: 10
+      - name: Expérience
+        url: experience/
+        weight: 20
+      - name: Projets
+        url: projects/
+        weight: 30
+      - name: Certifications
+        url: certifications/
+        weight: 40
+      - name: Contact
+        url: contact/
+        weight: 50
